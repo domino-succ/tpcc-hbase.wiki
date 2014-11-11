@@ -25,7 +25,7 @@ TPC-C使用tpmC值（Transactions per Minute）来衡量系统最大有效吞吐
 * Payment 43%，
 * OrderStatus 4%，
 * Delivery 4%，
-* StockLevel 4%；
+* StockLevel 4%.
 
 然后，终端模拟用户输入事务所需的参数，并等待一个输入时间（Keying Time）；等待结束后，事务执行正式开始，执行结束后记录事务的实际执行时间（txnRT），TPC-C对每类事务的执行时间都有一个最低要求，分别是：
 * 至少90%的NewOrder事务执行时间要低于5秒，
