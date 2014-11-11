@@ -6,7 +6,9 @@ TPC-C是对OLTP系统进行测试的标准，而HBase作为新型NoSQL数据库�
 * 对于字符串型数据，使用Unicode编码后的二进制数据进行存储。
 * 对于整型、浮点型以及日期时间型数据，统一采用8字节长整型数进行保存，转换协议采用HBase自带的Bytes工具类。
 * 对于RowKey，使用整型ID转化为定长字符串，不足长度在左边补‘0’，具体长度根据库表而定。
+
 # 库表设计
+
 WAREHOUSE表，RowKey由5个字节组成，由W_ID直接进行赋值，其他字段对应于TPC-C的WAREHOUSE表。
 
 DISTRICT表，RowKey由5个字节的W_ID及2个字节的D_ID拼接组成，其他字段对应于TPC-C的DISTRICT表。
